@@ -43,7 +43,8 @@ export default function BookRequestButton({ book }: BookRequestButtonProps) {
 
 
     return (
-        <div className="w-sm text-white text-xl md:text-xl text-center flex-col bg-[#1A4131] md:w-sm flex border-2 border-[#1A4131] p-5 md:p-6 rounded-lg gap-2 mt-10 
+        <div className="md:w-sm text-white text-xl md:text-xl text-center flex-col bg-[#1A4131] 
+                        flex border-2 border-[#1A4131] p-5 md:p-6 rounded-lg gap-2 mt-10 
                         hover:bg-transparent transition duration-300
                         hover:text-[#1A4131] hover:border-2 hover:border-[#F77429] hover:cursor-pointer">
             <button 
