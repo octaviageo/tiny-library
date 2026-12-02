@@ -9,7 +9,7 @@ export default async function BookDetailPage({ params } : BookDetailPageProps) {
     const {id} = await params
     const book = await getBookById(id)
     return (
-        <div className="container max-w-6xl md:mt-10 md:mb-10 px-4 py-8 md:px-10 md:py-15 rounded-lg mx-auto bg-[#E6EAE8]">
+        <div className="container max-w-6xl md:mt-10 md:mb-10 px-10 py-8 md:px-10 md:py-15 rounded-lg mx-auto bg-[#E6EAE8]">
       <article className="grid grid-cols-1 gap-15 lg:grid-cols-2">
         {/* Image Section */}
         <figure className="relative overflow-hidden rounded-lg shadow-lg aspect-square">
@@ -24,7 +24,7 @@ export default async function BookDetailPage({ params } : BookDetailPageProps) {
         </figure>
 
         {/* Content Section */}
-        <section className="flex flex-col md:justify-between h-full">
+        <section className="flex flex-col md:justify-between h-full ">
              <div>
              <Pill
               className="mb-4 w-fit "
@@ -59,11 +59,10 @@ export default async function BookDetailPage({ params } : BookDetailPageProps) {
           </div>
           </div>
           {/* //Price and request button section */}
-          <div className=" flex-col md:w-sm flex p-5 md:p-6 rounded-lg gap-2 mt-10">
-              <p
-              className="bg-[#F77429] text-white px-4 py-2 rounded-lg">
-                Price: €{book.price} (incl. VAT)
-              </p>
+          <div className="flex-col bg-[#F77429] w-35 flex p-3 rounded-lg">
+              <p className="text-white text-base text-center ">
+                Price: €{book.price}</p>
+              <span className="text-white text-sm md:text-l text-center">(incl. VAT)</span>
           </div>
 
           <div>
