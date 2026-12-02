@@ -62,19 +62,31 @@ export default function BookRequestButton({ book }: BookRequestButtonProps) {
                 <div className="fixed inset-0 z-50 m-auto h-fit w-[min(92vw,28rem)] rounded-2xl 
                                 border border-stone-200 bg-white p-6 shadow-xl backdrop:bg-stone-900/50 
                                 backdrop:backdrop-blur-sm">
-                    <div className="flex flex-col items-end">
+                  <div className="relative mb-5 text-center">
                         <button
-                                type="button"
-                                onClick={() => setIsRequesting(false)}
-                                className="text-black-800 text-base transition duration-300 hover:text-black-600 
-                                            hover:text-[#F77429] cursor-pointer">
-                                    X
-                        </button>     
-                    </div>           
-                    <div>                
-                        <h2 className="text-lg font-semibold mb-4 text-[#F77429]">You are requesting:</h2>
-                        <p className="mb-1 text-lg"><strong>{book.name}</strong></p>
-                        <p className="mb-4 text-base">by {book.author}</p>
+                            type="button"
+                            onClick={() => setIsRequesting(false)}
+                            aria-label="Close request form"
+                            className="absolute right-0 top-0 rounded-full p-2 text-xl 
+                            leading-none text-stone-500 transition-colors hover:bg-stone-100 
+                            hover:text-[#F77429] cursor-pointer"
+                        >
+                            ✕
+                        </button>
+
+                        <div className="px-10">
+                            <h2 className="mb-2 text:lg md:text-xl font-semibold text-[#F77429]">
+                            You are requesting:
+                            </h2>
+
+                            <p className="mb-1 break-words text-base font-bold text-stone-900 sm:text-lg">
+                            {book.name}
+                            </p>
+
+                            <p className="text-sm text-stone-600 sm:text-base">
+                            by {book.author}
+                            </p>
+                        </div>
                     </div>
                
                 <form 

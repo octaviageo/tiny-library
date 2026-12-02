@@ -59,7 +59,7 @@ export default async function BookDetailPage({ params } : BookDetailPageProps) {
           </div>
           </div>
           {/* //Price and request button section */}
-          <div className="flex-col bg-[#F77429] w-35 flex p-3 rounded-lg">
+          <div className="flex-col bg-[#F77429] w-sm md:w-35 flex p-3 rounded-lg">
               <p className="text-white text-base text-center ">
                 Price: €{book.price}</p>
               <span className="text-white text-sm md:text-l text-center">(incl. VAT)</span>
