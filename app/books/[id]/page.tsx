@@ -3,6 +3,7 @@ import {BookDetailPageProps} from "@/app/types";
 import { FaRegHeart } from "react-icons/fa6"
 import Pill from "@/app/components/Pill"
 import placeholderImg from "@/public/book.svg"
+import BookRequestButton from "@/app/components/BookRequestButton"
 
 export default async function BookDetailPage({ params } : BookDetailPageProps) {
     const {id} = await params
@@ -57,11 +58,33 @@ export default async function BookDetailPage({ params } : BookDetailPageProps) {
             <span className="font-bold text-lg" aria-label={`${book.likes} likes`}>{book.likes}</span>
           </div>
           </div>
+          {/* //Price and request button section */}
+          <div className=" flex-col md:w-sm flex p-5 md:p-6 rounded-lg gap-2 mt-10">
+              <p
+              className="bg-[#F77429] text-white px-4 py-2 rounded-lg">
+                Price: €{book.price} (incl. VAT)
+              </p>
+          </div>
 
-          <div className=" flex-col bg-[#1A4131] md:w-sm flex p-5 md:p-6 rounded-lg gap-2 mt-10">
+          <div>
+            <BookRequestButton
+              book={book}
+             />
+          </div>
+             
+
+
+
+
+          {/* //Old price and request button section */}
+          {/* <div className="flex flex-col md:flex-row gap-4 items-center">
+            <BookRequestButton 
+                  book={book} />
+          </div>
+          <div className="flex-col bg-[#1A4131] md:w-sm flex p-5 md:p-6 rounded-lg gap-2 mt-10">
             <p className="text-white text-xl md:text-2xl text-center ">Price: €{book.price}</p>
             <span className="text-white text-sm md:text-l text-center">(incl. VAT)</span>
-          </div>
+          </div> */}
 
           {/* <div className="text-sm text-gray-500">
             <time dateTime={book.dateAdded}>

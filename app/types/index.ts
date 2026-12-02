@@ -73,3 +73,8 @@ export type CategoryPageProps = {
 export type NoSearchResultsProps = {
   query: string;
 };
+
+//Book request form types
+export type BookRequestButtonProps = {
+  book: Book
+}

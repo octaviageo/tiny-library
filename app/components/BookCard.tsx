@@ -6,6 +6,7 @@ import { FaRegHeart } from "react-icons/fa6"
 import Link from "next/link"
 
 
+
 export default function BookCard ({book} : BookCardProps) {
     return (
        <Link
