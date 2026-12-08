@@ -4,6 +4,8 @@ import heroImage from "@/public/library.png"
 import stack from "@/public/icons/Stack.svg"
 import globe from "@/public/icons/GlobeSimple.svg"
 import flag from "@/public/icons/Flag.svg"
+import { ImBooks, ImGrin, ImBookmarks  } from "react-icons/im";
+
 
 
 export default function About () {
@@ -50,7 +52,8 @@ export default function About () {
                     <div className="grid gap-6 md:gap-0 md:grid-cols-3">
                         <article className="p-6 bg-white">
                             <div className="flex items-center mb-4 space-x-4">
-                                <Image src={stack} alt="Stack of books" width={20} height={20} />
+                                {/* <Image src={stack} alt="Stack of books" width={20} height={20} /> */}
+                                <ImBooks className="w-6 h-6" />
                                 <h3 className=" text-xl font-semibold font-montserrat-alternates 
                                 ">
                                 Curated, not crowded
@@ -63,7 +66,8 @@ export default function About () {
                         </article>
                         <article className="p-6 bg-white border-gray-400 md:border-x">
                             <div className="flex items-center mb-4 space-x-4">
-                                <Image src={globe} alt="World globe" width={20} height={20} />
+                                {/* <Image src={globe} alt="World globe" width={20} height={20} /> */}
+                                <ImBookmarks className="w-6 h-6" />
                                 <h3 className=" text-xl font-semibold font-montserrat-alternates">
                                 Easy to browse
                             </h3>
@@ -75,7 +79,8 @@ export default function About () {
                         </article>
                         <article className="p-6 bg-white">
                             <div className="flex items-center mb-4 space-x-4">
-                                <Image src={flag} alt="Flag icon" width={20} height={20} />
+                                {/* <Image src={flag} alt="Flag icon" width={20} height={20} /> */}
+                                <ImGrin className="w-6 h-6" /> 
                             <h3 className=" text-xl font-semibold font-montserrat-alternates">
                                 Readers first
                             </h3>
